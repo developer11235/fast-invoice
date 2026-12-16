@@ -2,6 +2,8 @@
 
 A minimal, local-only invoice and correction generator. It reads JSON files, computes VAT, and writes PDF documents. No network access — all data stays on your disk.
 
+![Example invoice](docs/example-invoice.png)
+
 ## Requirements
 
 ```bash
