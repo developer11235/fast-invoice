@@ -1,0 +1,7 @@
+{
+  "name": "ACME Ltd",
+  "address": "Example Street 1\n10115 Berlin, Germany",
+  "tax_id": "DE123456789",
+  "bank_account": "Example Bank\n0000 1111 2222 3333",
+  "currency": "EUR"
+}

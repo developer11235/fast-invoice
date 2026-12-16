@@ -1,0 +1,8 @@
+[
+  {
+    "id": "acme",
+    "name": "Example Customer GmbH",
+    "address": "Customer Road 5\n10117 Berlin, Germany",
+    "tax_id": "DE987654321"
+  }
+]
